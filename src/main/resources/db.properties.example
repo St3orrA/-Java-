@@ -1,0 +1,4 @@
+# 复制本文件为 db.properties，并按本机 MySQL 的实际配置修改。
+db.url=jdbc:mysql://127.0.0.1:3306/express_wms?useUnicode=true&characterEncoding=UTF-8&useSSL=false&allowPublicKeyRetrieval=true&connectionTimeZone=Asia/Shanghai
+db.user=wms_user
+db.password=wms123456

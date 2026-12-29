@@ -1,0 +1,25 @@
+# Maven
+target/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local database configuration (may contain credentials)
+src/main/resources/db.properties
+
+# Local runtime data
+data/
